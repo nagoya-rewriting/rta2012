@@ -1,0 +1,9 @@
+
+
+Invoke imageindex in each folder
+
+In order to recurse automatically, put the following into .imageindexrc
+
+  $do_recurse = 1
+  1;
+

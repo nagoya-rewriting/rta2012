@@ -1,0 +1,15 @@
+@charset "euc-jp";
+
+a:link {color: #009999;} 
+a:visited {
+	color: #008A8A;
+} 
+a:active {} 
+a:hover {
+	color: #00AEAE;
+}
+
+#nav ul li a:link {color: #444;}
+#nav ul li a:visited {color: #444;}
+#nav ul li a:active {} 
+#nav ul li a:hover {color: #646464;}

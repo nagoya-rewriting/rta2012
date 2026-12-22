@@ -1,0 +1,85 @@
+
+body, table {
+   margin: 0;
+   padding: 0;
+   font-family: Arial, Helvetica, sans-serif; 
+   font-size: 12px
+}
+
+table {
+#  border-collapse: collapse;
+  border: 0
+}
+td {
+#  border: 1px solid #000000;
+  padding: 0px 5px;
+  border: 0
+}
+
+H1 { font-size: 26px}
+H2 { font-size: 20px}
+H3 { font-size: 16px}
+
+P, UL {line-height: 130%}
+
+DL {line-height: 150%}
+
+A IMG {border-style:none}
+
+.warning { color: red }
+
+.top { 
+  margin:0;
+  font-size: 14pt
+}
+
+
+#backgd{
+  margin:0 0 0 160px;
+  _margin:0;
+  padding:0;
+  _padding:0 0 0 160px;
+}
+
+#top{
+  margin:	0;
+  padding:	0;
+  clear:	both;
+  height:	150px;
+  margin-left:	-160px;
+  background-image: url("pics/topimage.jpg"); 
+/*
+  background-image: url("pics/toyota-auditorium.jpg"); 
+*/
+  background-position: center center;
+}
+
+#btm{
+  background-color: #FFEABB;
+  float:	left;
+  width:	100%;
+  border-left: 160px solid #FFD577;
+  margin-left: -160px;
+  display:	inline
+}
+
+#navigation{
+  float:	left;
+  width:	150px;
+  margin-left:	-160px;
+  position:	relative;
+  padding-left:	5px;
+  padding-right: 5px;
+  padding-top:   10px;
+  padding-bottom: 10px;
+}
+
+#main{
+  float:	left;
+  width:	98%;
+  padding-left:	10px;
+  padding-top:	10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+}
+

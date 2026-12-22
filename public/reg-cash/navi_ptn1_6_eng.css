@@ -1,0 +1,100 @@
+@charset "euc-jp";
+
+#nav-sanka a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_sanka.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-hotel a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_hotel.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-koutu a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_koutu.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-set a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_kakuyasu.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-tour a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_tour.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-other a#main {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_sonota.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-kakunin a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_kakunin_henkou.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-kessai a {
+	height: 38px;
+	width: 174px;
+	background-image: url(nav_osiharai.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-endai a {
+	height: 47px;
+	width: 174px;
+	background-image: url(nav_umin.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-tabi a {
+	height: 57px;
+	width: 174px;
+	background-image: url(nav_yado.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
+
+#nav-kojinjouhou a {
+	height: 47px;
+	width: 174px;
+	background-image: url(nav_personalinfo.jpg);
+	background-repeat: no-repeat;
+	display: block;
+	text-indent: -999999px;
+}
