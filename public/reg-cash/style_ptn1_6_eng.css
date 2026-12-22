@@ -1,6 +1,6 @@
 @charset "euc-jp";
 
-/* ¥Ú¡¼¥¸¹½Â¤¡ÊÂçÏÈ¡Ë¤Î»ØÄê
+/* ãƒšãƒ¼ã‚¸æ§‹é€ ï¼ˆå¤§æ ï¼‰ã®æŒ‡å®š
 --------------------------------------------------------------- */
 body {
 	background-color: #FBF9F6;
@@ -23,7 +23,7 @@ body {
 
 
 
-/* ¥Ø¥Ã¥À¡¼
+/* ãƒ˜ãƒƒãƒ€ãƒ¼
 --------------------------------------------------------------- */
 #header {
 	background-image: url(header_bg.jpg);
@@ -161,7 +161,7 @@ body {
 
 
 
-/* ¥á¥¤¥ó¥¨¥ê¥¢
+/* ãƒ¡ã‚¤ãƒ³ã‚¨ãƒªã‚¢
 --------------------------------------------------------------- */
 #wrapper {
 	width: 910px;
@@ -183,7 +183,7 @@ body {
 	margin-left: auto;
 }
 
-/* º¸¥Ê¥Ó¥²¡¼¥·¥ç¥ó
+/* å·¦ãƒŠãƒ“ã‚²ãƒ¼ã‚·ãƒ§ãƒ³
 --------------------------------------------------------------- */
 #nav {
 	float: left;
@@ -369,7 +369,7 @@ body {
 	margin-top: 18px;
 }
 
-/* ±¦¥³¥ó¥Æ¥ó¥Ä
+/* å³ã‚³ãƒ³ãƒ†ãƒ³ãƒ„
 --------------------------------------------------------------- */
 #con {
 	float: right;
@@ -378,7 +378,7 @@ body {
 	margin-right: 28px;
 }
 
-/* ±¦¥³¥ó¥Æ¥ó¥Ä¡¡-¡¡¥È¥Ã¥×¥Ú¡¼¥¸
+/* å³ã‚³ãƒ³ãƒ†ãƒ³ãƒ„ã€€-ã€€ãƒˆãƒƒãƒ—ãƒšãƒ¼ã‚¸
 --------------------------------------------------------------- */
 #area-news {
 	background-image: url(top_info_bg.gif);
@@ -776,7 +776,7 @@ input,select,textarea{
 
 
 
-/* ¥Õ¥Ã¥¿¡¼
+/* ãƒ•ãƒƒã‚¿ãƒ¼
 --------------------------------------------------------------- */
 #footer {
 	clear: both;
@@ -800,7 +800,7 @@ input,select,textarea{
 }
 
 
-/* ¥³¥ó¥Æ¥ó¥Ä¥Æ¥­¥¹¥È¤Î»ØÄê
+/* ã‚³ãƒ³ãƒ†ãƒ³ãƒ„ãƒ†ã‚­ã‚¹ãƒˆã®æŒ‡å®š
 --------------------------------------------------------------- */
 .right {
 	text-align: right !important;
@@ -852,11 +852,11 @@ input,select,textarea{
 
 .ttl {
 	font-size: 18px;
-	font-family: "¥Ò¥é¥®¥ÎÌÀÄ« Pro W3", "£Í£Ó £ĞÌÀÄ«", "Hiragino Mincho Pro", "MS PMincho", serif;
+	font-family: "ãƒ’ãƒ©ã‚®ãƒæ˜æœ Pro W3", "ï¼­ï¼³ ï¼°æ˜æœ", "Hiragino Mincho Pro", "MS PMincho", serif;
 	margin: 1.75em;
 }
 
-/* ²èÁü¤Î²£¤Ë¥Æ¥­¥¹¥È²ó¤ê¹ş¤ß */
+/* ç”»åƒã®æ¨ªã«ãƒ†ã‚­ã‚¹ãƒˆå›ã‚Šè¾¼ã¿ */
 .img-float {
 	float:left;
 }
@@ -956,7 +956,7 @@ table {
 }
 
 
-/* con°Ê²¼
+/* conä»¥ä¸‹
 --------------------------------------------------------------- */
 h2.eng-ttl2 {
 	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Verdana, Arial, sans-serif;
@@ -980,17 +980,17 @@ h2.eng-ttl2 {
 	font-style: italic;
 }
 .list-ptn1 ol li span {
-	font-family: "¥Ò¥é¥®¥Î³Ñ¥´ Pro W3", "Hiragino Kaku Gothic Pro", "¥á¥¤¥ê¥ª", Meiryo, Osaka, "£Í£Ó £Ğ¥´¥·¥Ã¥¯", "MS PGothic", sans-serif;
+	font-family: "ãƒ’ãƒ©ã‚®ãƒè§’ã‚´ Pro W3", "Hiragino Kaku Gothic Pro", "ãƒ¡ã‚¤ãƒªã‚ª", Meiryo, Osaka, "ï¼­ï¼³ ï¼°ã‚´ã‚·ãƒƒã‚¯", "MS PGothic", sans-serif;
 	font-style: normal;
 	font-weight: normal;
 }
 
 
 
-/* ¥Ú¡¼¥¸¸ÇÍ­¤Î»ØÄê
+/* ãƒšãƒ¼ã‚¸å›ºæœ‰ã®æŒ‡å®š
 --------------------------------------------------------------- */
 
-/* ÂåÉ½¼Ô¥Ú¡¼¥¸ */
+/* ä»£è¡¨è€…ãƒšãƒ¼ã‚¸ */
 #page-daihyousha {
 	margin-top: 50px;
 	margin-bottom: 50px;
@@ -1023,7 +1023,7 @@ h2.eng-ttl2 {
 	float: left;
 }
 
-/* ¥í¥°¥¤¥ó¡¦ÂåÉ½¼ÔÅĞÏ¿¸å¤Î¥¢¥¤¥³¥ó */
+/* ãƒ­ã‚°ã‚¤ãƒ³ãƒ»ä»£è¡¨è€…ç™»éŒ²å¾Œã®ã‚¢ã‚¤ã‚³ãƒ³ */
 #area-login-icon {
 	width: 600px;
 	margin-right: auto;
@@ -1076,7 +1076,7 @@ h2.eng-ttl2 {
 
 
 
-/* ¸Ä¿Í¾ğÊóÆ±°ÕÊ¸½ñ */
+/* å€‹äººæƒ…å ±åŒæ„æ–‡æ›¸ */
 .doui-h1 {
 	font-size: 14px;
 	text-align: center;
@@ -1159,7 +1159,7 @@ h2.eng-ttl2 {
 }
 
 
-/* Ì¤¥í¥°¥¤¥ó */
+/* æœªãƒ­ã‚°ã‚¤ãƒ³ */
 #area-error h3 {
 	color: #F60;
 	font-weight: bold;
@@ -1299,7 +1299,7 @@ h2 #name-ccvalid {
 
 
 
-/* ¢£·èºÑ²èÌÌ */
+/* â– æ±ºæ¸ˆç”»é¢ */
 .box-kessai {
 	margin-top: 36px;
 }
@@ -1521,7 +1521,7 @@ h2 #name-ccvalid {
 }
 
 
-/* ¥³¥ó¥Ó¥Ë¥í¥´ */
+/* ã‚³ãƒ³ãƒ“ãƒ‹ãƒ­ã‚´ */
 .cvs-logo-l {
 	text-indent: -999999px;
 	display: block;
@@ -1642,7 +1642,7 @@ h3.chuijikou {
 
 
 
-/* ¥¯¥ì¥¸¥Ã¥È¥í¥´ */
+/* ã‚¯ãƒ¬ã‚¸ãƒƒãƒˆãƒ­ã‚´ */
 #credit-logo #cc-logo-jcb {
 	background-image: url(credit_logo_jcb.jpg);
 	background-repeat: no-repeat;
@@ -1699,7 +1699,7 @@ h3.chuijikou {
 }
 
 
-/* ¢£·èºÑ²èÌÌ ¡ä ¥¯¥ì¥¸¥Ã¥È¥«¡¼¥É¾ğÊó¤Î¤´ÆşÎÏ²èÌÌ¡¢¥³¥ó¥Ó¥Ë·èºÑ²èÌÌ¶¦ÄÌ */
+/* â– æ±ºæ¸ˆç”»é¢ ï¼ ã‚¯ãƒ¬ã‚¸ãƒƒãƒˆã‚«ãƒ¼ãƒ‰æƒ…å ±ã®ã”å…¥åŠ›ç”»é¢ã€ã‚³ãƒ³ãƒ“ãƒ‹æ±ºæ¸ˆç”»é¢å…±é€š */
 .box-kessai .box-kessai-main-inner {
 	width: 560px;
 	background-color: #FFF;
@@ -1751,7 +1751,7 @@ h3.chuijikou {
 	padding-bottom: 20px;
 }
 
-/* ·èºÑ²èÌÌ ¡ä ¥¯¥ì¥¸¥Ã¥È¥«¡¼¥É¾ğÊóÆşÎÏ²èÌÌ */
+/* æ±ºæ¸ˆç”»é¢ ï¼ ã‚¯ãƒ¬ã‚¸ãƒƒãƒˆã‚«ãƒ¼ãƒ‰æƒ…å ±å…¥åŠ›ç”»é¢ */
 .box-kessai .box-kessai-main-inner .card-text {
 	margin-right: 20px;
 	margin-left: 20px;
@@ -1764,7 +1764,7 @@ h3.chuijikou {
 	background-position: 0px 4px;
 }
 
-/* ·èºÑ²èÌÌ ¡ä ¥³¥ó¥Ó¥Ë·èºÑ²èÌÌ */
+/* æ±ºæ¸ˆç”»é¢ ï¼ ã‚³ãƒ³ãƒ“ãƒ‹æ±ºæ¸ˆç”»é¢ */
 #box-conveni-text-imptnt {
 	background-color: #FFF5EC;
 	padding-top: 12px;
@@ -1792,7 +1792,7 @@ h3.chuijikou {
 
 
 
-/* ¥³¥ó¥Ó¥Ë·èºÑ¡Ú´°Î»¡Û»ş */
+/* ã‚³ãƒ³ãƒ“ãƒ‹æ±ºæ¸ˆã€å®Œäº†ã€‘æ™‚ */
 #cvs-kanryou h5 {
 	background-image: url(icon_dot_grn.gif);
 	background-repeat: no-repeat;
@@ -1848,7 +1848,7 @@ h3.chuijikou {
 
 
 
-/* ¥ª¥ó¥é¥¤¥ó¥¯¥ì¥¸¥Ã¥È */
+/* ã‚ªãƒ³ãƒ©ã‚¤ãƒ³ã‚¯ãƒ¬ã‚¸ãƒƒãƒˆ */
 .cc-error h3 {
 	font-size: 110%;
 	font-weight: bold;
@@ -1890,7 +1890,7 @@ h3.chuijikou {
 
 
 
-/* ¥Û¥Æ¥ëÍ½Ìó */
+/* ãƒ›ãƒ†ãƒ«äºˆç´„ */
 #btn-hotelmap {
 	height: 31px;
 	width: 122px;
@@ -1906,7 +1906,7 @@ h3.chuijikou {
 
 
 
-/* ¤½¤ÎÂ¾¤ÎÍ½Ìó */
+/* ãã®ä»–ã®äºˆç´„ */
 #page-other {
 	margin-top: 20px;
 }
@@ -1923,7 +1923,7 @@ h3.chuijikou {
 
 
 
-/* ¥Ä¥¢¡¼Í½Ìó */
+/* ãƒ„ã‚¢ãƒ¼äºˆç´„ */
 #page-tour .area-tour {
 	margin-top: 3em;
 }
@@ -1963,7 +1963,7 @@ h3.chuijikou {
 
 
 
-/* ¸òÄÌ¥»¥Ã¥ÈÍ½Ìó¡¢¸òÄÌÍ½Ìó */
+/* äº¤é€šã‚»ãƒƒãƒˆäºˆç´„ã€äº¤é€šäºˆç´„ */
 #page-set p,
 #page-koutu p {
 	margin: 1.5em;
@@ -1972,7 +1972,7 @@ h3.chuijikou {
 
 
 
-/* ±éÂêÅĞÏ¿ */
+/* æ¼”é¡Œç™»éŒ² */
 #ttl3-umin {
 	background-image: url(ttl_umin.jpg);
 	background-repeat: no-repeat;
@@ -2076,7 +2076,7 @@ h3.chuijikou {
 }
 
 
-/* Î¹¤×¤é¤¶ */
+/* æ—…ã·ã‚‰ã– */
 #page-tabiplaza p {
 	background-image: url(icon_arrow_list.jpg);
 	background-repeat: no-repeat;
@@ -2086,7 +2086,7 @@ h3.chuijikou {
 }
 
 
-/* ¾ğÊó¥Ú¡¼¥¸¡Ê¼«Í³¡Ë */
+/* æƒ…å ±ãƒšãƒ¼ã‚¸ï¼ˆè‡ªç”±ï¼‰ */
 #ttl-jouhou {
 	font-size: 120%;
 	font-weight: bold;
@@ -2097,7 +2097,7 @@ h3.chuijikou {
 }
 
 
-/* Í½Ìó½ªÎ»¡¢Í½Ìó³«»Ï¥Ú¡¼¥¸ */
+/* äºˆç´„çµ‚äº†ã€äºˆç´„é–‹å§‹ãƒšãƒ¼ã‚¸ */
 #page-before-after p {
 	margin: 30px;
 }
